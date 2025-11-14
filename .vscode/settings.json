@@ -1,0 +1,11 @@
+{
+    "workbench.colorCustomizations": {
+        "activityBar.background": "#3F243C",
+        "titleBar.activeBackground": "#593354",
+        "titleBar.activeForeground": "#FCF9FC"
+    },
+    "marscode.codeCompletionPro": {
+        "enableCodeCompletionPro": false
+    },
+    "marscode.enableInlineCommand": true
+}
